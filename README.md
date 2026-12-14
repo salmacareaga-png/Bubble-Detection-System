@@ -6,7 +6,7 @@ Prototipo de un sistema embebido para detectar burbujas de aire en una manguera 
 
 ## Características 
 
-- Adquisición de la salida analógica AD del sensor infrarrojo mediante ADC calibrado.
+- Adquisición de la salida analógica AD del sensor infrarrojo
 - Filtrado digital, histéresis y confirmación de lecturas consecutivas.
 - Control de un motor bidireccional mediante señales FI y BI.
 - Supervisión de dos finales de carrera y tiempos máximos de movimiento.
@@ -15,28 +15,28 @@ Prototipo de un sistema embebido para detectar burbujas de aire en una manguera 
 - Máquina de estados con FreeRTOS, colas y grupos de eventos.
 
 
-## Componente o señal	Pin XIAO	GPIO	Función
-Sensor infrarrojo, salida analógica AD	D0	GPIO0	Entrada ADC1, canal 0
-Controlador del motor, entrada FI	D1	GPIO1	Salida digital
-Controlador del motor, entrada BI	D2	GPIO2	Salida digital
-Buzzer	D3	GPIO21	Salida digital
-OLED SDA	D4	GPIO22	Datos I²C
-OLED SCL	D5	GPIO23	Reloj I²C
-Final de carrera de cierre	D6	GPIO16	Entrada digital activa en bajo
-Final de carrera de apertura	D7	GPIO17	Entrada digital activa en bajo
-Pulsador S2, apertura y confirmación	D8	GPIO19	Entrada digital activa en bajo
-Pulsador S1, silencio	D9	GPIO20	Entrada digital activa en bajo
-LED indicador	D10	GPIO18	Salida digital
+| Componente o señal | Pin XIAO | GPIO | Función |
+|---|---|---|---|
+| Sensor infrarrojo, salida analógica AD | D0 | GPIO0 | Entrada ADC1, canal 0 |
+| Controlador del motor, entrada FI | D1 | GPIO1 | Salida digital |
+| Controlador del motor, entrada BI | D2 | GPIO2 | Salida digital |
+| Buzzer | D3 | GPIO21 | Salida digital |
+| OLED SDA | D4 | GPIO22 | Datos I²C |
+| OLED SCL | D5 | GPIO23 | Reloj I²C |
+| Final de carrera de cierre | D6 | GPIO16 | Entrada digital activa en bajo |
+| Final de carrera de apertura | D7 | GPIO17 | Entrada digital activa en bajo |
+| Pulsador S2, apertura y confirmación | D8 | GPIO19 | Entrada digital activa en bajo |
+| Pulsador S1, silencio | D9 | GPIO20 | Entrada digital activa en bajo |
+| LED indicador | D10 | GPIO18 | Salida digital |
 
 
-## Compilación del firmware
+## Contenido 
+El respositorio contiene: 
+-​Archivos CAD de la carcasa nativos
+-​Esquemáticos electrónicos.
+-​Código fuente documentado.
 
-Se requiere ESP-IDF 6.1 instalado y una terminal con su entorno activado. Desde la raíz del repositorio:
 
-```powershell
-cd firmware
-idf.py build
-```
 
 
 ## Autoría 
