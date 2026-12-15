@@ -1,4 +1,4 @@
-# Sensor de goteo y detección de burbujas de aire
+# Detección de burbujas de aire
 
 ![ESP32-C6](https://img.shields.io/badge/MCU-ESP32--C6-blue) ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-6.1-red) 
 
