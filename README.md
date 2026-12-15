@@ -38,7 +38,6 @@ El respositorio contiene:
 
 
 
-
 ## Autoría 
 
-Elaborado por Salma Careaga Luciana Guevara y Joselin Tarifa
+Elaborado por Salma Careaga,Luciana Guevara y Yoselin Tarifa
