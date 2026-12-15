@@ -1,6 +1,6 @@
 # Sensor de goteo y detección de burbujas de aire
 
-![ESP32-C6](https://img.shields.io/badge/MCU-ESP32--C6-blue) ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-6.1-red) ![Estado](https://img.shields.io/badge/Estado-Prototipo%20experimental-orange)
+![ESP32-C6](https://img.shields.io/badge/MCU-ESP32--C6-blue) ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-6.1-red) 
 
 Prototipo de un sistema embebido para detectar burbujas de aire en una manguera de suero mediante un sensor infrarojo y activa una alarma. 
 
